@@ -1,0 +1,13 @@
+flask
+pandas
+numpy
+librosa
+scikit-learn
+joblib
+soundfile
+noisereduce
+resampy
+torch
+torchaudio
+faiss-cpu
+matplotlib
